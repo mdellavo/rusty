@@ -55,7 +55,6 @@ pub fn record_vote(bot: &mut IrcBot, stream: &mut IrcConnection, message: &IrcMe
         params![Utc::now(), ident.id, target.id, vote, reason]
     )?;
 
-
     Ok(())
 }
 
